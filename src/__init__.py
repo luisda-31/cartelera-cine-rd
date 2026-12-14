@@ -1,0 +1,1 @@
+"""Paquete principal del proyecto de cartelera Caribbean Cinemas RD."""
